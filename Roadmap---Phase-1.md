@@ -18,12 +18,12 @@ _Welcome to the cic wiki roadmap!_
 ## 3. define the scope and boundaries for roadmap
 
 **SCOPE**
-- Project objectives(Needs)
-- Goals(Visions)
-- Resources
-- Budget
-- Schedule
+- _Project objectives (Needs)_ - calculate future amount, principal amount, interest rate and number of periods
+- _Goals (Visions)_ - include compounding periods, periodic compounding and investment/loan graph
+- _Resources_ - ?
+- _Budget_ - ?
+- _Schedule_ - ?
 
 **BOUNDARIES**
-- Limitations
-- Parameters
+- _Limitations_ - ?
+- _Parameters_ - ?
