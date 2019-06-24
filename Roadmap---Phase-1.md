@@ -12,18 +12,16 @@ _Welcome to the cic wiki roadmap!_
 ## 2. provide leadership / sponsorship
 
 - University of Brighton - https://www.brighton.ac.uk/index.aspx
-- Cambridge Gophers - https://www.meetup.com/Cambridge-Gophers/
-- Alphabet Inc. - https://abc.xyz/
 
 ## 3. define the scope and boundaries for roadmap
 
 **SCOPE**
 - _Project objectives (Needs)_ - calculate future amount, principal amount, interest rate and number of periods
 - _Goals (Visions)_ - include compounding periods, periodic compounding and investment/loan graph
-- _Resources_ - ?
-- _Budget_ - ?
-- _Schedule_ - ?
+- _Resources_ - my personal computer, university resources, public library resources, government resources
+- _Budget_ - £0.00
+- _Schedule_ - 24/06/2019-25/12/2019
 
 **BOUNDARIES**
-- _Limitations_ - ?
-- _Parameters_ - ?
+- _Limitations_ - mathematical knowledge, mental health
+- _Parameters_ - financial, accounting and economic data
