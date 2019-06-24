@@ -5,14 +5,18 @@ _Welcome to the cic wiki roadmap!_
 ## 1. identify the "product" that is the focus of the roadmap
 - Compound Interest Calculator
 ## 2. identify the critical system requirements and their targets
-- 
+- Mathematical Programming Types
+- Mathematical Optimization
 ## 3. specify the major technology areas
-- 
+- Applied Mathematics
+- Mathematical Economics
 ## 4. specify the technology drivers and their targets
-- 
+- Golang, a modern open-source programming language; which makes software development simple yet efficient
 ## 5. identify technology alternatives and their timelines
--
+- Java
+- C++
+- Python
 ## 6. recommend the technology alternatives that should be pursued
--
+- C++
 ## 7. create the technology roadmap report
 -
