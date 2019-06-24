@@ -7,7 +7,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate future amount **[satisfied]**
 - calculate principal amount **[satisfied]**
 - calculate interest rate **[satisfied]**
-- calculate number of periods **[take action to satisfy]**
+- calculate number of periods **[satisfied]**
 
 ## 2. provide leadership / sponsorship
 
