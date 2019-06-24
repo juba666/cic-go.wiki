@@ -5,7 +5,7 @@ _Welcome to the cic wiki roadmap!_
 ## 1. satisfy essential conditions
 
 - calculate future amount **[satisfied]**
-- calculate principal amount **[take action to satisfy]**
+- calculate principal amount **[satisfied]**
 - calculate interest rate **[take action to satisfy]**
 - calculate number of periods **[take action to satisfy]**
 
