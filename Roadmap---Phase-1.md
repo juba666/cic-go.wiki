@@ -9,7 +9,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate interest rate **[satisfied]**
 - calculate number of periods **[satisfied]**
 - calculate periodic compounding future amount **[satisfied]**
-- calculate effective annual interest rate **[take action to satisfy]**
+- calculate effective annual interest rate **[satisfied]**
 
 ## 2. provide leadership / sponsorship
 
