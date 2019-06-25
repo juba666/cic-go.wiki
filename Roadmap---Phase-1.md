@@ -10,7 +10,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate number of periods **[satisfied]**
 - calculate periodic compounding future amount **[satisfied]**
 - calculate effective annual interest rate **[satisfied]**
-- support verification and validation for user input **[take actions to satisfy]**
+- support verification/validation for function selection and user input **[take actions to satisfy]**
 - provide GUI for function selection and user input **[take actions to satisfy]**
 
 ## 2. provide leadership / sponsorship
