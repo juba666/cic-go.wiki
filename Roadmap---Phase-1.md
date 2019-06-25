@@ -8,6 +8,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate principal amount **[satisfied]**
 - calculate interest rate **[satisfied]**
 - calculate number of periods **[satisfied]**
+- calculate periodic compounding interest rate **[take action to satisfy]**
 
 ## 2. provide leadership / sponsorship
 
@@ -16,12 +17,19 @@ _Welcome to the cic wiki roadmap!_
 ## 3. define the scope and boundaries for roadmap
 
 **SCOPE**
-- _Project objectives (Needs)_ - calculate future amount, principal amount, interest rate and number of periods
-- _Goals (Visions)_ - include compounding periods, periodic compounding and investment/loan graph
+
+- _Project objectives (Needs)_ - calculate future amount, principal amount, interest rate, number of periods and periodic compounding interest rate
+
+- _Goals (Visions)_ - include investment/loan graph
+
 - _Resources_ - my personal computer, university resources, public library resources, government resources
+
 - _Budget_ - £0.00
+
 - _Schedule_ - 24/06/2019-25/12/2019
 
 **BOUNDARIES**
+
 - _Limitations_ - mathematical knowledge, mental health
+
 - _Parameters_ - financial, accounting and economic data
