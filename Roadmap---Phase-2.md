@@ -23,6 +23,6 @@ _Welcome to the cic wiki roadmap!_
 - C#, C++, C
 - Python
 ## 7. create the technology roadmap report
-`IDENTIFICATION OF TECHNOLOGY = GOLANG`
+`IDENTIFICATION OF TECHNOLOGY = Golang`
 - https://github.com/avelino/awesome-go#gui
 - https://github.com/zserge/webview
