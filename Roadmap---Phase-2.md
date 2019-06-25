@@ -14,15 +14,14 @@ _Welcome to the cic wiki roadmap!_
 - Golang, a modern open-source programming language; which makes software development simple yet efficient
 ## 5. identify technology alternatives and their timelines
 - C#, C++, C
-- Java
+- Java, JavaScript
 - Python
-- Ruby
-- GNU Smalltalk
 ## 6. recommend the technology alternatives that should be pursued
 - GNU Smalltalk
-- C#, C++, C
+- Node.js
 - Python
 ## 7. create the technology roadmap report
 `IDENTIFICATION OF TECHNOLOGY` 
 - Golang - https://github.com/avelino/awesome-go#gui
 - Blink - https://www.chromium.org/blink
+- Electron - https://electronjs.org/
