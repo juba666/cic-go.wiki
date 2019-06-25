@@ -23,7 +23,7 @@ _Welcome to the cic wiki roadmap!_
 
  _Project objectives (Needs)_ 
 - **[back-end]** calculate future amount, principal amount, interest rate, number of periods, periodic compounding future amount and effective annual interest rate
-- support verification and validation for user input
+- support verification/validation for function selection and user input
 - **[front-end]** provide GUI for function selection and user input
 
  _Goals (Visions)_ 
