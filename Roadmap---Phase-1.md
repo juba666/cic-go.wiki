@@ -10,6 +10,8 @@ _Welcome to the cic wiki roadmap!_
 - calculate number of periods **[satisfied]**
 - calculate periodic compounding future amount **[satisfied]**
 - calculate effective annual interest rate **[satisfied]**
+- support verification and validation for user input **[take actions to satisfy]**
+- provide GUI for function selection and user input **[take actions to satisfy]**
 
 ## 2. provide leadership / sponsorship
 
@@ -19,18 +21,27 @@ _Welcome to the cic wiki roadmap!_
 
 **SCOPE**
 
-- _Project objectives (Needs)_ - **[back-end]** calculate future amount, principal amount, interest rate, number of periods, periodic compounding future amount and effective annual interest rate/ **[front-end]** provide GUI for function selection and input
+ _Project objectives (Needs)_ 
+- **[back-end]** calculate future amount, principal amount, interest rate, number of periods, periodic compounding future amount and effective annual interest rate
+- support verification and validation for user input
+- **[front-end]** provide GUI for function selection and user input
 
-- _Goals (Visions)_ - include investment/loan graph or visual representation
+ _Goals (Visions)_ 
+- include investment/loan graph or visual representation
 
-- _Resources_ - smartphone, personal computer, university resources, public library resources, government resources
+ _Resources_ 
+- smartphone, personal computer, university resources, public library resources, government resources
 
-- _Budget_ - £0.00
+ _Budget_ 
+- £0.00
 
-- _Schedule_ - 24/06/2019 - 25/12/2019
+ _Schedule_ 
+- 24/06/2019 - 25/12/2019
 
 **BOUNDARIES**
 
-- _Limitations_ - mathematical knowledge, mental health, budget
+ _Limitations_ 
+- mathematical knowledge, mental health, budget
 
-- _Parameters_ - financial, accounting and economic data
+ _Parameters_ 
+- financial, accounting and economic data
