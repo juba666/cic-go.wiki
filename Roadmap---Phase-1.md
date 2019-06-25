@@ -8,7 +8,8 @@ _Welcome to the cic wiki roadmap!_
 - calculate principal amount **[satisfied]**
 - calculate interest rate **[satisfied]**
 - calculate number of periods **[satisfied]**
-- calculate periodic compounding interest rate **[take action to satisfy]**
+- calculate periodic compounding future amount **[take action to satisfy]**
+- calculate effective annual interest rate **[take action to satisfy]**
 
 ## 2. provide leadership / sponsorship
 
@@ -18,7 +19,7 @@ _Welcome to the cic wiki roadmap!_
 
 **SCOPE**
 
-- _Project objectives (Needs)_ - calculate future amount, principal amount, interest rate, number of periods and periodic compounding interest rate
+- _Project objectives (Needs)_ - calculate future amount, principal amount, interest rate, number of periods, periodic compounding future amount and effective annual interest rate
 
 - _Goals (Visions)_ - include investment/loan graph
 
