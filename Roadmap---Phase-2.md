@@ -13,14 +13,14 @@ _Welcome to the cic wiki roadmap!_
 ## 4. specify the technology drivers and their targets
 - Golang, a modern open-source programming language; which makes software development simple yet efficient
 ## 5. identify technology alternatives and their timelines
-- C#,C++,C
+- C#, C++, C
 - Java
 - Python
 - Ruby
 - GNU Smalltalk
 ## 6. recommend the technology alternatives that should be pursued
 - GNU Smalltalk
-- C#,C++,C
+- C#, C++, C
 - Python
 ## 7. create the technology roadmap report
 - [_TBC_]
