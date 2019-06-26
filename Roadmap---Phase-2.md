@@ -11,8 +11,10 @@ _Welcome to the cic wiki roadmap!_
 - Applied Mathematics
 - Mathematical Economics
 ## 4. specify the technology drivers and their targets
-- Golang, a modern open-source programming language; which makes software development simple yet efficient
-- Bitcoin, a cryptocurrency, a form of electronic cash, a decentralized digital currency without a central bank or single administrator that can be sent from user to user on the peer-to-peer bitcoin network without the need for intermediaries
+- **Golang**, a modern open-source programming language; which makes software development simple yet efficient
+- **Bitcoin**, a cryptocurrency, a form of electronic cash, a decentralized digital currency without a central bank or single administrator that can be sent from user to user on the peer-to-peer bitcoin network without the need for intermediaries
+- **Blink**, a browser engine used in the Google Chrome browser and many other projects. It is developed as part of the Chromium project
+- **Electron**, an open-source framework developed and maintained by GitHub. Electron allows for the development of desktop GUI applications using web technologies, it combines the Chromium rendering engine and the Node.js runtime
 ## 5. identify technology alternatives and their timelines
 - C#, C++, C
 - Java, JavaScript
