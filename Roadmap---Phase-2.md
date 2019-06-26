@@ -12,6 +12,7 @@ _Welcome to the cic wiki roadmap!_
 - Mathematical Economics
 ## 4. specify the technology drivers and their targets
 - Golang, a modern open-source programming language; which makes software development simple yet efficient
+- Bitcoin, a cryptocurrency, a form of electronic cash, a decentralized digital currency without a central bank or single administrator that can be sent from user to user on the peer-to-peer bitcoin network without the need for intermediaries
 ## 5. identify technology alternatives and their timelines
 - C#, C++, C
 - Java, JavaScript
@@ -23,5 +24,6 @@ _Welcome to the cic wiki roadmap!_
 ## 7. create the technology roadmap report
 `IDENTIFICATION OF TECHNOLOGY` 
 - Golang - https://github.com/avelino/awesome-go#gui
+- Bitcoin - https://bitcoin.org/en/
 - Blink - https://www.chromium.org/blink
 - Electron - https://electronjs.org/
