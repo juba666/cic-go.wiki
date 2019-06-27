@@ -19,10 +19,11 @@ _Welcome to the cic wiki roadmap!_
 - C#, C++, C
 - Java, JavaScript
 - Python
+- PHP
+- https://www.geeksforgeeks.org/program-find-compound-interest/
 ## 6. recommend the technology alternatives that should be pursued
-- GNU Smalltalk
-- Node.js
-- Python
+- GNU Smalltalk - http://smalltalk.gnu.org/
+- Node.js - https://nodejs.org/en/
 ## 7. create the technology roadmap report
 `IDENTIFICATION OF TECHNOLOGY` 
 - Golang - https://github.com/avelino/awesome-go#gui
