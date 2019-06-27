@@ -12,6 +12,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate effective annual interest rate **[satisfied]**
 - support verification/validation for function selection and user input **[satisfied]**
 - provide GUI for function selection and user input **[take actions to satisfy]**
+- calculate annuities **[take actions to satisfy]**
 
 ## 2. provide leadership / sponsorship
 
