@@ -15,6 +15,8 @@ _Welcome to the cic wiki roadmap!_
 - **Bitcoin**, a cryptocurrency, a form of electronic cash, a decentralized digital currency without a central bank or single administrator that can be sent from user to user on the peer-to-peer bitcoin network without the need for intermediaries
 - **Blink**, a browser engine used in the Google Chrome browser and many other projects. It is developed as part of the Chromium project
 - **Electron**, an open-source framework developed and maintained by GitHub. Electron allows for the development of desktop GUI applications using web technologies, it combines the Chromium rendering engine and the Node.js runtime
+- **Lorca**, A very small library to build modern HTML5 desktop apps in Go. It uses Chrome browser as a UI layer. Unlike Electron it doesn't bundle Chrome into the app package, but rather reuses the one that is already installed. Lorca establishes a connection to the browser window and allows calling Go code from the UI and manipulating UI from Go in a seamless manner
+- **Webview**, A tiny cross-platform webview library for C/C++/Golang to build modern cross-platform GUIs. Also, there are Rust bindings, Python bindings, Nim bindings, Haskell and C# bindings available. It supports two-way JavaScript bindings (to call JavaScript from C/C++/Go and to call C/C++/Go from JavaScript). It uses Cocoa/WebKit on macOS, gtk-webkit2 on Linux and MSHTML (IE10/11) on Windows.
 ## 5. identify technology alternatives and their timelines
 - C#, C++, C
 - Java, JavaScript
