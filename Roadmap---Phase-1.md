@@ -12,7 +12,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate effective annual interest rate **[satisfied]**
 - calculate present value of annuity **[satisfied]**
 - calculate value of each payment for annuity **[take actions to satisfy]**
-- support verification/validation for function selection and user input **[satisfied]**
+- support verification and validation for function selection and input **[satisfied]**
 
 ## 2. provide leadership / sponsorship
 
@@ -24,10 +24,10 @@ _Welcome to the cic wiki roadmap!_
 
  _Project objectives (Needs)_ 
 - **[back-end]** calculate future amount, principal amount, interest rate, number of periods, periodic compounding future amount, effective annual interest rate, present value of annuity and value of each payment for annuity
-- support verification/validation for function selection and user input
+- support verification and validation for function selection and input
 
  _Goals (Visions)_ 
-- **[front-end]** provide GUI for function selection and user input
+- **[front-end]** provide GUI for function selection and input
 - include investment/loan graph or visual representation
 
  _Resources_ 
