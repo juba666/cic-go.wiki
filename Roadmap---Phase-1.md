@@ -28,7 +28,7 @@ _Welcome to the cic wiki roadmap!_
 
  _Goals (Visions)_ 
 - **[front-end]** provide GUI for function selection and input
-- include investment/loan graph or visual representation
+- include investment/loan graph or other visual representation
 
  _Resources_ 
 - smartphone, personal computer, university resources, public library resources, government resources
