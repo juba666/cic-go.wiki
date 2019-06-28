@@ -10,9 +10,9 @@ _Welcome to the cic wiki roadmap!_
 - calculate number of periods **[satisfied]**
 - calculate periodic compounding future amount **[satisfied]**
 - calculate effective annual interest rate **[satisfied]**
+- calculate present value of annuity **[satisfied]**
 - support verification/validation for function selection and user input **[satisfied]**
 - provide GUI for function selection and user input **[take actions to satisfy]**
-- calculate present value of annuity **[take actions to satisfy]**
 - calculate value of each payment for annuity **[take actions to satisfy]**
 
 ## 2. provide leadership / sponsorship
