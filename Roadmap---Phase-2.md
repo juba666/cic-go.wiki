@@ -30,4 +30,4 @@ _Welcome to the cic wiki roadmap!_
 - Bitcoin - https://bitcoin.org/en/
 - Blink - https://www.chromium.org/blink
 - Electron - https://electronjs.org/
-- Lorca/Webview - https://www.phoronix.com/scan.php?page=news_item&px=HTML5-Golang-Desktop-Apps
+- Lorca/Webview - https://mirrors.dotsrc.org/fosdem/2019/UD2.120/godesktopapps.webm
