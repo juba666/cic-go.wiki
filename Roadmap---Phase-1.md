@@ -42,7 +42,7 @@ _Welcome to the cic wiki roadmap!_
 ### **BOUNDARIES**
 
  _Limitations_ 
-- mathematical knowledge, mental health, budget
+- mathematical knowledge, budget
 
  _Parameters_ 
 - financial, accounting and economic data
