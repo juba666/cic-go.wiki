@@ -13,6 +13,7 @@ _Welcome to the cic wiki roadmap!_
 - calculate present value of annuity **[satisfied]**
 - calculate value of each payment for annuity **[satisfied]**
 - support verification and validation for function selection and input **[satisfied]**
+- provide GUI for function selection and input **[take actions to satisfy]**
 
 ## 2. provide leadership / sponsorship
 
